@@ -1,0 +1,1 @@
+The Overlapped Conics Lunar Targeting Program is a tool to generate initial guesses for Apollo lunar missions. It uses the overlapped conics (also called pseudostate) technique, which makes it more accurate than the common patched conics technique.
